@@ -1,8 +1,8 @@
 # Dinsdag
 # Nick van Slooten
-**Wat heb je sinds de vorige stand-up gedaan? **
+**Wat heb je sinds de vorige stand-up gedaan?**
 Interview gedaan en Behoefteanalyse gemaakt.
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen?**
 Groepsversie maken van behoefteanalyse
 **Verwacht obstakels/problemen zie je? Nee
 Kan het team je helpen?** ja
@@ -13,7 +13,7 @@ Kan het team je helpen?** ja
 
 **Wat ga je vandaag doen?** verder met de groepsversie van de behoefte analyse
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?** nee
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** nee maar als ik het toch tegen kom dan kan mijn team helpen
 
 
 # Naam
