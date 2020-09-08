@@ -8,12 +8,12 @@ Ik ga vandaag alle documenten inleveren die we af hebben
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee.
 
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+## Tim
+**Wat heb je sinds de vorige stand-up gedaan?**Bezig geweest met de interview vragen
 
-**Wat ga je vandaag doen?**
+**Wat ga je vandaag doen?**verder met de groepsversie voor de interview vragen
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**nee
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
