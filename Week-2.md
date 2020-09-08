@@ -16,7 +16,7 @@ Kan het team je helpen?** ja
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?** nee maar als ik het toch tegen kom dan kan mijn team helpen
 
 
-# Naam
+# Jelmer
 **Wat heb je sinds de vorige stand-up gedaan? **
 
 **Wat ga je vandaag doen? **
