@@ -7,12 +7,13 @@ Groepsversie maken van behoefteanalyse
 **Verwacht obstakels/problemen zie je? Nee
 Kan het team je helpen?** ja
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
 
-**Wat ga je vandaag doen? **
+# Tim
+**Wat heb je sinds de vorige stand-up gedaan?** bezig geweest met de behoefte analyse en het interview gedaan
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Wat ga je vandaag doen?** verder met de groepsversie van de behoefte analyse
+
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** nee
 
 
 # Naam
