@@ -15,9 +15,12 @@ Nee.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?** nee
 
-## Naam
+## Jelmer
 **Wat heb je sinds de vorige stand-up gedaan?**
+Gewerkt aan interview vragen.
 
 **Wat ga je vandaag doen?**
+Samen met groepsleden aan de groepsversie van de interviewvragen werken.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Nee
