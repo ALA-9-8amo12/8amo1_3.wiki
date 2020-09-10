@@ -50,7 +50,7 @@ Ik ga vandaag plan van aanpak maken.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee
 
-# Naam
+# Jelmer
 **Wat heb je sinds de vorige stand-up gedaan?**
 Individuele versie van de behoefteanalyse in het sjabloon gezet en de groepsversie van de behoefteanalyse gemaakt.
 
