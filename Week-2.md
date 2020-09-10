@@ -22,7 +22,7 @@ Interview gehouden met de opdrachtgever.
 En de individuele versie van de behoefteanalyse gemaakt.
 
 **Wat ga je vandaag doen? **
-Aan de groepsversie van de behoefteanalyse gewerkt.
+Aan de groepsversie van de behoefteanalyse werken.
 
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
@@ -52,7 +52,10 @@ Nee
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
+Individuele versie van de behoefteanalyse in het sjabloon gezet en de groepsversie van de behoefteanalyse gemaakt.
 
 **Wat ga je vandaag doen?**
+Ik ga vandaag aan de individuele versie van de plan van aanpak werken.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+nee.
