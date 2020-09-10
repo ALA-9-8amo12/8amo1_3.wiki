@@ -38,13 +38,17 @@ Nee.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?** Ik verwacht geen obstakels maar als ik een obstakel heb kan mijn team er bij helpen
 
 
-# Naam
+# Nick
+
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Ik heb de groepsversie van behoefteanalyse gemaakt
+
 **Wat ga je vandaag doen?**
+Ik ga vandaag plan van aanpak maken.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Nee
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
