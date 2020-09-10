@@ -30,12 +30,12 @@ Nee.
 
 
 # Donderdag
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+# Tim
+**Wat heb je sinds de vorige stand-up gedaan?** Ik ben bezig geweest met het maken van mijn eigen behoefte analyse en met de groepsversie van de behoeft analyse.
 
-**Wat ga je vandaag doen?**
+**Wat ga je vandaag doen?** Ik ga vandaag verder met het maken van het plan van aanpak
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** Ik verwacht geen obstakels maar als ik een obstakel heb kan mijn team er bij helpen
 
 
 # Naam
