@@ -20,9 +20,12 @@ Ik kan niets doen omdat ik alles af heb voor nu.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee.
 
-# Naam
+# Jelmer
 **Wat heb je sinds de vorige stand-up gedaan? **
+Ik heb de individuele versie en de groepsversie van de plan van aanpak gemaakt.
 
 **Wat ga je vandaag doen? **
+Niets. Ik heb alles tot nu toe af.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+nee.
