@@ -20,12 +20,15 @@ Functioneel ontwerp afmaken
 
 Nee.
 
-# Naam
+# Jelmer
 **Wat heb je sinds de vorige stand-up gedaan? **
+Aan het functioneel ontwerp gewerkt.
 
 **Wat ga je vandaag doen? **
+Verder werken aan het functioneel ontwerp en deze afronden.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+nee.
 
 # Donderdag
 
