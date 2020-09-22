@@ -8,11 +8,11 @@
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?** nee. ja
 
 # Nick
-**Wat heb je sinds de vorige stand-up gedaan? **
+**Wat heb je sinds de vorige stand-up gedaan?**
 
 Begin gemaakt functioneel ontwerp
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen?**
 
 Functioneel ontwerp afmaken
 
@@ -21,10 +21,10 @@ Functioneel ontwerp afmaken
 Nee.
 
 # Jelmer
-**Wat heb je sinds de vorige stand-up gedaan? **
+**Wat heb je sinds de vorige stand-up gedaan?**
 Aan het functioneel ontwerp gewerkt.
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen?**
 Verder werken aan het functioneel ontwerp en deze afronden.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
