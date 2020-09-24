@@ -39,13 +39,14 @@ nee.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?** nee. ja.
 
-# Naam
+# Nick
 **Wat heb je sinds de vorige stand-up gedaan?**
+Ik heb mijn functioneel ontwerp bijna af.
 
 **Wat ga je vandaag doen?**
-
+Functioneel ontwerp afmaken en begin maken technisch ontwerp
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Nee.
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
