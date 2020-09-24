@@ -32,23 +32,23 @@ nee.
 
 # Donderdag
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Tim
+**Wat heb je sinds de vorige stand-up gedaan?** Ik heb een usecase diagram gemaakt. Dat is het enige wat ik gedaan heb sinds afgelopen standup omdat ik mijn word niet kon openen door een update
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen?** verder met het maken van functioneel ontwerp en beginnen met technische ontwerp
+
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** nee. ja.
+
+# Naam
+**Wat heb je sinds de vorige stand-up gedaan?**
+
+**Wat ga je vandaag doen?**
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 # Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+**Wat heb je sinds de vorige stand-up gedaan?**
 
-**Wat ga je vandaag doen? **
-
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
-
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen?**
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
