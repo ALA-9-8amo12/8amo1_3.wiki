@@ -47,9 +47,12 @@ Ik heb mijn functioneel ontwerp bijna af.
 Functioneel ontwerp afmaken en begin maken technisch ontwerp
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee.
-# Naam
+# Jelmer
 **Wat heb je sinds de vorige stand-up gedaan?**
+Aan het Functionel Ontwerp gewerkt.
 
 **Wat ga je vandaag doen?**
+Functioneel Ontwerp afronden en starten met het Technisch Ontwerp
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+nee
