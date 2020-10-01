@@ -9,10 +9,15 @@
 
 # Nick
 **Wat heb je sinds de vorige stand-up gedaan? **
+
 Een begin gemaakt van technisch ontwerp
+
 **Wat ga je vandaag doen? **
+
 Technisch ontwerp afmaken en groepsversie maken
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?** nee
+
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** 
+nee
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
