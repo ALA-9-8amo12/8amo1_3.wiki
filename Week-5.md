@@ -19,11 +19,16 @@ Technisch ontwerp afmaken en groepsversie maken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?** 
 nee
 
-# Naam
+# Jelmer
 **Wat heb je sinds de vorige stand-up gedaan? **
+
+Ik heb gewerkt aan het Technisch Ontwerp
 
 **Wat ga je vandaag doen? **
 
+Werken aan de groepsversie van het Technisch Ontwerp
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
+nee
 
