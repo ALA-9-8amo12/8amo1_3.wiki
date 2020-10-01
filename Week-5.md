@@ -1,11 +1,11 @@
 # Donderdag
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Tim de Kok
+**Wat heb je sinds de vorige stand-up gedaan?** het maken van het technidche ontwerp
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen** verder met het maken van het techinische ontwerp
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** nee en zo wel ja
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
