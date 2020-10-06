@@ -7,13 +7,16 @@
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?** geen obstakels, zo wel kan mijn team helpen
 
-# Naam
+# Nick
 **Wat heb je sinds de vorige stand-up gedaan? **
 
+Afmaken van technisch ontwerp
+
 **Wat ga je vandaag doen? **
+Ik ga beginnen met ontwikkelomgeving
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
 
