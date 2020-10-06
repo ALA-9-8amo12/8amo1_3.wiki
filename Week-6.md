@@ -17,12 +17,18 @@ Ik ga beginnen met ontwikkelomgeving
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 nee
-# Naam
+# Jelmer
 **Wat heb je sinds de vorige stand-up gedaan? **
+
+Technisch ontwerp groepsversie afgemaakt.
 
 **Wat ga je vandaag doen? **
 
+Werken aan de ontwikkelomgeving.
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+nee
 
 # Donderdag
 
