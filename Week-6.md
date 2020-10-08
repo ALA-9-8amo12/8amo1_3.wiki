@@ -8,21 +8,21 @@
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?** geen obstakels, zo wel kan mijn team helpen
 
 # Nick
-**Wat heb je sinds de vorige stand-up gedaan? **
+**Wat heb je sinds de vorige stand-up gedaan?**
 
 Afmaken van technisch ontwerp
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen?**
 Ik ga beginnen met ontwikkelomgeving
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 nee
 # Jelmer
-**Wat heb je sinds de vorige stand-up gedaan? **
+**Wat heb je sinds de vorige stand-up gedaan?**
 
 Technisch ontwerp groepsversie afgemaakt.
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen?**
 
 Werken aan de ontwikkelomgeving.
 
@@ -32,12 +32,12 @@ nee
 
 # Donderdag
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Tim
+**Wat heb je sinds de vorige stand-up gedaan?** Begin gemaakt aan het de ontwikkelomging
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen?** Verder met het afmaken van de ontwikkelomgeving
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** geen obstakels zo wel kan mijn team mij helpen.
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
