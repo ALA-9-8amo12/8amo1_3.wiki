@@ -46,11 +46,17 @@ nee
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-# Naam
+# Jelmer
 **Wat heb je sinds de vorige stand-up gedaan? **
+
+Aan de individuele versie van de Ontwikkelomgeving gewerkt.
 
 **Wat ga je vandaag doen? **
 
+Aan de groepsversie van de Ontwikkelomgeving werken.
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Nee.
 
 
