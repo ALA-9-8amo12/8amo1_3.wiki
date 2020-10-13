@@ -7,13 +7,13 @@
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?** geen obstakels team kan wel helpen
 
-# Naam
+# Nick
 **Wat heb je sinds de vorige stand-up gedaan? **
-
+Verder gewerkt aan andere vakken
 **Wat ga je vandaag doen? **
-
+verder werken aan andere vakken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
 
