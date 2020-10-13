@@ -17,12 +17,15 @@ verder werken aan andere vakken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 nee
-# Naam
+# Jelmer
 **Wat heb je sinds de vorige stand-up gedaan? **
+Aan andere vakken gewerkt.
 
 **Wat ga je vandaag doen? **
+Aan andere vakken werken.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+nee
 
 # Donderdag
 
