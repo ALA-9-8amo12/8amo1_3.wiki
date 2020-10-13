@@ -5,7 +5,7 @@
 
 **Wat ga je vandaag doen?** ik ben voor nu met alles voor project klaar ik ga dus verder met andere vakken
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**geen obstakels team kan wel helpen
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** geen obstakels team kan wel helpen
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
