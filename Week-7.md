@@ -1,11 +1,11 @@
 # Dinsdag
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Tim
+**Wat heb je sinds de vorige stand-up gedaan?** sinds vorige standup heb ik de ontwikkelomgeving afgerond
 
-**Wat ga je vandaag doen? **
+**Wat ga je vandaag doen?** ik ben voor nu met alles voor project klaar ik ga dus verder met andere vakken
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**geen obstakels team kan wel helpen
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
