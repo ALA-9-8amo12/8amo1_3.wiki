@@ -29,12 +29,12 @@ nee
 
 # Donderdag
 
-# Naam
-**Wat heb je sinds de vorige stand-up gedaan? **
+# Tim
+**Wat heb je sinds de vorige stand-up gedaan?** verder gegaan met mijn huiswerk
+ 
+**Wat ga je vandaag doen? ** Doorgaan met mijn huiswerk
 
-**Wat ga je vandaag doen? **
-
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**nee
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
