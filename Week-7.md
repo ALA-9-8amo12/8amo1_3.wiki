@@ -43,11 +43,17 @@ nee
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-# Naam
+# Jelmer
 **Wat heb je sinds de vorige stand-up gedaan? **
+
+Verder gewerkt aan andere vakken.
 
 **Wat ga je vandaag doen? **
 
+Verder werken aan andere vakken.
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+nee.
 
 
