@@ -1,5 +1,5 @@
 # Dinsdag
-## Naam
+## Tim
 **Wat heb je sinds de vorige stand-up gedaan?** begonnen met het homescreen van de app
 
 **Wat ga je vandaag doen?** Ik ga verder met het homescreen van de app
