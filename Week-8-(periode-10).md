@@ -15,12 +15,18 @@ Ik ga een begin maken aan het programmeren van het splashscreen
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 nee
-## Naam
+## Jelmer
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+De android applicatie aangemaakt en toegevoegd aan github.
 
 **Wat ga je vandaag doen?**
 
+Werken aan dummiepagina's.
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+geen.
 
 
 # Donderdag
