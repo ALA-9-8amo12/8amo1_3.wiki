@@ -6,13 +6,15 @@
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?** Ik verwacht geen problemen. groep kan me helpen als ik wel problemen tegen kom
 
-## Naam
+## Nick
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Ik heb met de groep afspraken gemaakt over het programmeren van het project.
 **Wat ga je vandaag doen?**
+Ik ga een begin maken aan het programmeren van het splashscreen
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
