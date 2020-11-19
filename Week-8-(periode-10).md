@@ -30,12 +30,12 @@ geen.
 
 
 # Donderdag
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+## Tim
+**Wat heb je sinds de vorige stand-up gedaan?** Bezig geweest met het maken van de homescreen
 
-**Wat ga je vandaag doen?**
+**Wat ga je vandaag doen?** Het afmaken van het keuze menu
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** verwacht geen problemen. zo wel kan mijn team mij helpen
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
