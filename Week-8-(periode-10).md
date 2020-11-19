@@ -46,9 +46,13 @@ een begin gemaakt aan het splashscreen
 splashscreen afmaken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee
-## Naam
+
+## Jelmer
 **Wat heb je sinds de vorige stand-up gedaan?**
+Gewerkt aan dummypagina's.
 
 **Wat ga je vandaag doen?**
+Verder werken aan dummypagina's.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+nee.
