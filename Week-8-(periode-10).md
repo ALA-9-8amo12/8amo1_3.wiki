@@ -37,13 +37,15 @@ geen.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?** verwacht geen problemen. zo wel kan mijn team mij helpen
 
-## Naam
+## Nick
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+een begin gemaakt aan het splashscreen
 **Wat ga je vandaag doen?**
 
+splashscreen afmaken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Nee
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
