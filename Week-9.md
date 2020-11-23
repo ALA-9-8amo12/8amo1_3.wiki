@@ -6,12 +6,16 @@
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?** ik verwacht geen problemen. zo wel kan mijn team helpen
 
-## Naam
+## Nick
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Ik heb de splashscreen afgemaakt
 
 **Wat ga je vandaag doen?**
 
+begin maken aan plaatjes laten zien
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+nee
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
