@@ -28,12 +28,12 @@ Zorgen dat de woorden worden laten zien vanuit de firebase.
 nee
 
 # Dinsdag
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+## Tim
+**Wat heb je sinds de vorige stand-up gedaan?** Bezig geweest met het maken van een .json bestand voor firebase
 
-**Wat ga je vandaag doen?**
+**Wat ga je vandaag doen?** Verder met het .json bestand
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** ik verwacht geen problemen. zo wel kan mijn team helpen
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
