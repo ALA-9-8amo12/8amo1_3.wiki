@@ -45,13 +45,16 @@ Ik heb een begin gemaakt aan het begrijpen van glide
 begin maken aan programmeren met glide
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 nee
-## Naam
+
+## Jelmer
 **Wat heb je sinds de vorige stand-up gedaan?**
+Bekijken hoe ik ervoor kan zorgen dat woorden kunnen worden getoond.
 
 **Wat ga je vandaag doen?**
+Kijken hoe de woorden kunnen worden opgehaald uit de json database.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Nee.
 
 # Donderdag
 ## Naam
