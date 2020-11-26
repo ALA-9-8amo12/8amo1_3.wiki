@@ -64,13 +64,13 @@ Nee.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?** ik verwacht geen problemen. zo wel kan mijn team helpen
 
-## Naam
+## Nick
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Een begin gemaakt aan glide
 **Wat ga je vandaag doen?**
-
+Glide afmaken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Nee
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
