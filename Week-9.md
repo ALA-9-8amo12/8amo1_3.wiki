@@ -71,7 +71,7 @@ Een begin gemaakt aan glide
 Glide afmaken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee
-## Naam
+## Jelmer
 **Wat heb je sinds de vorige stand-up gedaan?**
 
 Bekeken hoe ik ervoor kan zorgen dat woorden kunnen worden getoond.
