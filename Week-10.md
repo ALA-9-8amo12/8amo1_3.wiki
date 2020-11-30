@@ -13,12 +13,16 @@ Verder gewerkt aan glide
 Hopelijk glide afmaken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee. Het team kan wel helpen
-## Naam
+
+## Jelmer
 **Wat heb je sinds de vorige stand-up gedaan?**
+Meegeholpen met het vullen van de database.
 
 **Wat ga je vandaag doen?**
+Zorgen dat woorden kunnen worden getoond in de app. 
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+nee.
 
 
 # Dinsdag
