@@ -40,12 +40,16 @@ Proberen de adapter aan de praat te krijgen
 Nog een keer de adapter proberen te fixen
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Ja,Ja
-## Naam
+
+## Jelmer
 **Wat heb je sinds de vorige stand-up gedaan?**
+Begin gemaakt aan de categoriepagina.
 
 **Wat ga je vandaag doen?**
+Verder werken aan de categoriepagina.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+nee
 
 
 # Donderdag
