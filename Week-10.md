@@ -33,13 +33,13 @@ nee.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?** ik verwacht geen problemen. zo wel kan mijn team helpen
 
-## Naam
+## Nick
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Proberen de adapter aan de praat te krijgen
 **Wat ga je vandaag doen?**
-
+Nog een keer de adapter proberen te fixen
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Ja,Ja
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
