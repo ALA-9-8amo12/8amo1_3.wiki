@@ -53,12 +53,12 @@ nee
 
 
 # Donderdag
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+## Tim
+**Wat heb je sinds de vorige stand-up gedaan?** categorie scherm maken in de app
 
-**Wat ga je vandaag doen?**
+**Wat ga je vandaag doen?** verder met het maken van categorie scherm maken in de app
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** ik verwacht geen problemen. zo wel kan mijn team helpen
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
