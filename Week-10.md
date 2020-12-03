@@ -60,13 +60,13 @@ nee
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?** ik verwacht geen problemen. zo wel kan mijn team helpen
 
-## Naam
+## Nick
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Ik heb de adapter opgelost
 **Wat ga je vandaag doen?**
-
+kijken hoe ik geluiden kan gebruiken in android
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Nee,nee
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
