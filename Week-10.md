@@ -67,11 +67,15 @@ Ik heb de adapter opgelost
 kijken hoe ik geluiden kan gebruiken in android
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Nee,nee
-## Naam
+
+## Jelmer
 **Wat heb je sinds de vorige stand-up gedaan?**
+Ik heb gewerkt aan de categoriepagina.
 
 **Wat ga je vandaag doen?**
+Ervoor zorgen dat de app categorieën uit de firebase kan halen en deze categorieën doorlinken naar de oefen- en toetspagina. 
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+nee, nee
 
 
