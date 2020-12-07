@@ -13,13 +13,15 @@
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Jelmer
 **Wat heb je sinds de vorige stand-up gedaan?**
+Geprobeerd om buttons van het categoriescherm te linken aan het id van de categorie.
 
 **Wat ga je vandaag doen?**
+Helpen bij de categoriepagina waar nodig.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Mogelijk, waar nodig kan mijn team mij helpen.
 
 # Dinsdag
 ## Naam
