@@ -6,13 +6,13 @@
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?** ja. ja.
 
-## Naam
+## Nick
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Gewerkt aan de geluiden
 **Wat ga je vandaag doen?**
-
+Ik had vandaag examen. maar nu ga ik verder met de geluiden
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee,nee
 ## Jelmer
 **Wat heb je sinds de vorige stand-up gedaan?**
 Geprobeerd om buttons van het categoriescherm te linken aan het id van de categorie.
