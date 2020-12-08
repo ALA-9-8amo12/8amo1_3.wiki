@@ -40,13 +40,16 @@ Afmaken van geluid
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Ja,ja
-## Naam
+
+## Jelmer
 **Wat heb je sinds de vorige stand-up gedaan?**
+Gewerkt aan de categoriepagina.
 
 **Wat ga je vandaag doen?**
+Verder werken aan de categoriepagina.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Mogelijk, waar nodig kan mijn team mij helpen.
 
 # Donderdag
 ## Naam
