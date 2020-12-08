@@ -24,12 +24,12 @@ Helpen bij de categoriepagina waar nodig.
 Mogelijk, waar nodig kan mijn team mij helpen.
 
 # Dinsdag
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+## Tim
+**Wat heb je sinds de vorige stand-up gedaan?** bezig geweest met categorie page
 
-**Wat ga je vandaag doen?**
+**Wat ga je vandaag doen?** verder met categorie pagina
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** ja. ja.
 
 ## Nick
 **Wat heb je sinds de vorige stand-up gedaan?**
