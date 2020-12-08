@@ -31,13 +31,15 @@ Mogelijk, waar nodig kan mijn team mij helpen.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
-## Naam
+## Nick
 **Wat heb je sinds de vorige stand-up gedaan?**
+Verder gewerkt aan geluid
 
 **Wat ga je vandaag doen?**
+Afmaken van geluid
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Ja,ja
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
