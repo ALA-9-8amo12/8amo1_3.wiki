@@ -66,11 +66,14 @@ geprobeerd de mediaplayer te maken
 mediaplayer afmaken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 kan problemen voorkomen, team kan hiermee helpen
-## Naam
+
+## Jelmer
 **Wat heb je sinds de vorige stand-up gedaan?**
+Gewerkt aan de categoriepagina
 
 **Wat ga je vandaag doen?**
+De link van afbeeldingen en geluidsfragmenten aanpassen in de database.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+Er moeten veel gegevens worden aangepast. Mogelijk kan iemand helpen met het aanpassen als het aanpassen te lang duurt.
 
