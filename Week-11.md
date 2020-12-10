@@ -59,13 +59,13 @@ Mogelijk, waar nodig kan mijn team mij helpen.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?** ja. ja.
 
-## Naam
+## Nick
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+geprobeerd de mediaplayer te maken
 **Wat ga je vandaag doen?**
-
+mediaplayer afmaken
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+kan problemen voorkomen, team kan hiermee helpen
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
