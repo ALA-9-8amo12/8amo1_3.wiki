@@ -1,12 +1,12 @@
 # Maandag
-## Naam
-**Wat is af? En wat moet nog gedaan worden deze week?**
+## Tim
+**Wat is af? En wat moet nog gedaan worden deze week?** category scherm is af nu moet nog heel het speel gedeelte gebeuren
 
-**Wat heb je sinds de vorige stand-up gedaan?**
+**Wat heb je sinds de vorige stand-up gedaan?**category scherm afgemaakt
 
-**Wat ga je vandaag doen?**
+**Wat ga je vandaag doen?** speelscherm verder
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** ja ja
 
 ## Naam
 **Wat is af? En wat moet nog gedaan worden deze week?**
