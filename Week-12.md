@@ -8,15 +8,15 @@
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?** ja ja
 
-## Naam
+## Nick
 **Wat is af? En wat moet nog gedaan worden deze week?**
-
+Oefen is af. Speel gedeelte moet nog gebeuren
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Geprobeerd geluid toe te voegen
 **Wat ga je vandaag doen?**
-
+geluid word vandaag afgemaakt
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+ja ja
 ## Naam
 **Wat is af? En wat moet nog gedaan worden deze week?**
 
