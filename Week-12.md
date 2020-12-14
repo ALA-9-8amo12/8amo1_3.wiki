@@ -17,15 +17,18 @@ Geprobeerd geluid toe te voegen
 geluid word vandaag afgemaakt
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 ja ja
-## Naam
+## Jelmer
 **Wat is af? En wat moet nog gedaan worden deze week?**
+Categorie deel en oefen deel is af. Het speel gedeelte moet nog af.
 
 **Wat heb je sinds de vorige stand-up gedaan?**
+Aanpassingen gedaan aan de database zodat plaatjes en geluidsbestanden goed gelinkt zijn.
 
 **Wat ga je vandaag doen?**
+Werken aan de speelpagina.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+mogelijk, ja.
 
 # Dinsdag
 ## Naam
