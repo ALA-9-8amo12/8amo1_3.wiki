@@ -38,13 +38,13 @@ mogelijk, ja.
 **Wat ga je vandaag doen?** speelscherm verder
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?** ja ja
-## Naam
+## Nick
 **Wat is af? En wat moet nog gedaan worden deze week?**
-
+Oefenscherm is af. Speelscherm moet nog gemaakt worden
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Ik heb het oefenscherm compleet afgemaakt
 **Wat ga je vandaag doen?**
-
+Ik ga vandaag het design aanpassen voor het quiz scherm
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 ## Naam
