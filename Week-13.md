@@ -15,7 +15,6 @@ Verder werken aan spelen
 
 ## Jelmer
 **Wat heb je sinds de vorige stand-up gedaan?**
--
 
 **Wat ga je vandaag doen?**
 
