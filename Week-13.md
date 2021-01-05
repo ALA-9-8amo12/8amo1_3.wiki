@@ -39,13 +39,16 @@ Verder gewerkt aan spelen
 Verder werken aan spelen
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 nee. ja
-## Naam
+
+## Jelmer
 **Wat heb je sinds de vorige stand-up gedaan?**
+Verder gewerkt aan de app.
 
 **Wat ga je vandaag doen?**
+Verder werken aan de app.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+geen. Ja.
 
 # Donderdag
 ## Naam
