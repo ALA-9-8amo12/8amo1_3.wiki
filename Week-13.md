@@ -58,13 +58,15 @@ geen. Ja.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?** ja en ja
 
-## Naam
+## Nick
 **Wat heb je sinds de vorige stand-up gedaan?**
+Ik heb verder gewerkt aan spelen
+
 
 **Wat ga je vandaag doen?**
-
+Verder werken aan spelen
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee,ja
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
