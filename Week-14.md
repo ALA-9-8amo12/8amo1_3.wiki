@@ -31,13 +31,13 @@ nee, ja.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?** ja en ja
 
-## Naam
+## Nick
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+gewerkt aan spelen
 **Wat ga je vandaag doen?**
-
+verder werken aan spelen
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+nee,nee
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
