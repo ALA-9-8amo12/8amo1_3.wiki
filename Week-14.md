@@ -49,12 +49,12 @@ Verder werken aan spelen.
 nee, ja
 
 # Donderdag
-## Naam
-**Wat heb je sinds de vorige stand-up gedaan?**
+## Tim
+**Wat heb je sinds de vorige stand-up gedaan?** bezig geweest met spelen
 
-**Wat ga je vandaag doen?**
+**Wat ga je vandaag doen?** verder met spelen
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** ja en ja
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
